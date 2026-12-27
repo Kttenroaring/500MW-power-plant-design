@@ -41,10 +41,11 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 ---
 
 ## 🖼️ Preview / 图纸预览
-<img width="961" height="679" alt="屏幕截图 2026-12-25 213747" src="https://github.com/user-attachments/assets/02b5ad0a-d750-44f6-9e90-8f161b0be6eb" />
-<img width="985" height="695" alt="屏幕截图 2026-12-25 213717" src="https://github.com/user-attachments/assets/85d1488d-f6c7-4385-9d09-bb8c7bffbc0f" />
-<img width="947" height="669" alt="屏幕截图 2026-12-25 213925" src="https://github.com/user-attachments/assets/295f3a6c-7237-4765-a138-7db7bb81d4a2" />
-<img width="948" height="670" alt="屏幕截图 2026-12-25 213809" src="https://github.com/user-attachments/assets/c1d17b24-ea0e-4170-b7d4-549ab2a3f797" />
+<img width="884" height="623" alt="image" src="https://github.com/user-attachments/assets/cf736ed9-9092-4db3-aade-3241fe79c7fb" />
+<img width="717" height="511" alt="image" src="https://github.com/user-attachments/assets/532e05db-0ec8-4bb7-9d32-3bf1e3b593c4" />
+<img width="953" height="671" alt="image" src="https://github.com/user-attachments/assets/71f55625-958a-458e-8397-bc08a9b94c55" />
+<img width="947" height="669" alt="image" src="https://github.com/user-attachments/assets/bcc1a379-35e2-427f-924c-f941ab6d4477" />
+
 
 
 📚 References / 参考文献
@@ -57,18 +58,3 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 ⚠️ Disclaimer / 声明
 This repository is for academic coursework and portfolio demonstration only. All drawings are adapted from standard engineering templates for educational purposes.
 本仓库仅用于课程学习与个人作品展示，图纸仅供教学交流参考。
-
-## 📂 Repository Structure / 仓库目录
-
-```text
-├── drawings/                                # CAD & PDF Drawings / 工程图纸
-│   ├── GDUT-E-01_Main_Connection.pdf        # 电气主接线图
-│   ├── GDUT-E-02_10kV_Switchgear_Layout.pdf # 10kV配电装置室平面布置图
-│   ├── GDUT-E-03_220kV_110kV_Section.pdf    # 220kV/110kV进出线断面图
-│   └── GDUT-E-04_10kV_Section.pdf           # 10kV进出线断面图
-├── simulation/                              # PSASP Results & Screenshots / 仿真结果
-│   ├── SC_220kV_Report.txt
-│   └── SC_10kV_Report.txt
-├── report/                                  # Design Specification / 设计说明书
-│   └── Design_Report_500MW_Plant.pdf
-└── README.md
