@@ -45,6 +45,7 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 <img width="717" height="511" alt="image" src="https://github.com/user-attachments/assets/532e05db-0ec8-4bb7-9d32-3bf1e3b593c4" />
 <img width="953" height="671" alt="image" src="https://github.com/user-attachments/assets/71f55625-958a-458e-8397-bc08a9b94c55" />
 <img width="947" height="669" alt="image" src="https://github.com/user-attachments/assets/bcc1a379-35e2-427f-924c-f941ab6d4477" />
+<img width="848" height="207" alt="image" src="https://github.com/user-attachments/assets/7fe10782-1edb-4b2f-9258-007104daddfa" />
 
 
 
