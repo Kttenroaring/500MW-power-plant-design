@@ -52,7 +52,8 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 │   ├── SC_220kV_Report.txt
 │   └── SC_10kV_Report.txt
 ├── report/                    # Design Specification / 设计说明书
-
+│   └── Design_Report_500MW_Plant.pdf
+└── README.md
 
 ---
 
@@ -73,5 +74,3 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 ⚠️ Disclaimer / 声明
 This repository is for academic coursework and portfolio demonstration only. All drawings are adapted from standard engineering templates for educational purposes.
 本仓库仅用于课程学习与个人作品展示，图纸仅供教学交流参考。
-│   └── Design_Report_500MW_Plant.pdf
-└── README.md
