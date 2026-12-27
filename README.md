@@ -52,5 +52,26 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 │   ├── SC_220kV_Report.txt
 │   └── SC_10kV_Report.txt
 ├── report/                    # Design Specification / 设计说明书
+
+
+---
+
+## 🖼️ Preview / 图纸预览
+<img width="961" height="679" alt="屏幕截图 2026-12-25 213747" src="https://github.com/user-attachments/assets/02b5ad0a-d750-44f6-9e90-8f161b0be6eb" />
+<img width="985" height="695" alt="屏幕截图 2026-12-25 213717" src="https://github.com/user-attachments/assets/85d1488d-f6c7-4385-9d09-bb8c7bffbc0f" />
+<img width="947" height="669" alt="屏幕截图 2026-12-25 213925" src="https://github.com/user-attachments/assets/295f3a6c-7237-4765-a138-7db7bb81d4a2" />
+<img width="948" height="670" alt="屏幕截图 2026-12-25 213809" src="https://github.com/user-attachments/assets/c1d17b24-ea0e-4170-b7d4-549ab2a3f797" />
+
+
+📚 References / 参考文献
+黄兴泉. 《发电厂电气部分课程设计》. 中国电力出版社.
+
+西北电力设计院. 《电力工程电气设计手册（第一分册）》. 中国电力出版社.
+
+姚春球. 《发电厂电气部分（第四版）》. 中国电力出版社.
+
+⚠️ Disclaimer / 声明
+This repository is for academic coursework and portfolio demonstration only. All drawings are adapted from standard engineering templates for educational purposes.
+本仓库仅用于课程学习与个人作品展示，图纸仅供教学交流参考。
 │   └── Design_Report_500MW_Plant.pdf
 └── README.md
