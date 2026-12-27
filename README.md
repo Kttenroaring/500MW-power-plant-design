@@ -40,23 +40,6 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 
 ---
 
-## 📂 Repository Structure / 仓库目录
-
-```text
-├── drawings/                  # CAD & PDF Drawings / 工程图纸
-│   ├── GDUT-E-01_Main_Connection.pdf      # 电气主接线图
-│   ├── GDUT-E-02_10kV_Switchgear_Layout.pdf # 10kV配电装置室平面布置图
-│   ├── GDUT-E-03_220kV_110kV_Section.pdf  # 220kV/110kV进出线断面图
-│   └── GDUT-E-04_10kV_Section.pdf         # 10kV进出线断面图
-├── simulation/                # PSASP Results & Screenshots / 仿真结果
-│   ├── SC_220kV_Report.txt
-│   └── SC_10kV_Report.txt
-├── report/                    # Design Specification / 设计说明书
-│   └── Design_Report_500MW_Plant.pdf
-└── README.md
-
----
-
 ## 🖼️ Preview / 图纸预览
 <img width="961" height="679" alt="屏幕截图 2026-12-25 213747" src="https://github.com/user-attachments/assets/02b5ad0a-d750-44f6-9e90-8f161b0be6eb" />
 <img width="985" height="695" alt="屏幕截图 2026-12-25 213717" src="https://github.com/user-attachments/assets/85d1488d-f6c7-4385-9d09-bb8c7bffbc0f" />
@@ -74,3 +57,18 @@ The project covers busbar configuration comparison, PSASP short-circuit modeling
 ⚠️ Disclaimer / 声明
 This repository is for academic coursework and portfolio demonstration only. All drawings are adapted from standard engineering templates for educational purposes.
 本仓库仅用于课程学习与个人作品展示，图纸仅供教学交流参考。
+
+## 📂 Repository Structure / 仓库目录
+
+```text
+├── drawings/                                # CAD & PDF Drawings / 工程图纸
+│   ├── GDUT-E-01_Main_Connection.pdf        # 电气主接线图
+│   ├── GDUT-E-02_10kV_Switchgear_Layout.pdf # 10kV配电装置室平面布置图
+│   ├── GDUT-E-03_220kV_110kV_Section.pdf    # 220kV/110kV进出线断面图
+│   └── GDUT-E-04_10kV_Section.pdf           # 10kV进出线断面图
+├── simulation/                              # PSASP Results & Screenshots / 仿真结果
+│   ├── SC_220kV_Report.txt
+│   └── SC_10kV_Report.txt
+├── report/                                  # Design Specification / 设计说明书
+│   └── Design_Report_500MW_Plant.pdf
+└── README.md
